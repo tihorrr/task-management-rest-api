@@ -1,0 +1,959 @@
+{
+  "file": "/var/www/html/Golang/controllers/task_controller.go:28",
+  "func": "task-management-service/controllers.CreateTask",
+  "level": "error",
+  "msg": "Error decoding request body:json: Unmarshal(non-pointer dto.CreateTaskRequest)",
+  "time": "2026-02-11 16:12:54"
+}
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:13:05"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (8 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:13:05"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (8 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/services/task_service.go:48",
+  "func": "task-management-service/services.CreateTaskService.func1",
+  "level": "info",
+  "msg": "Background task started for taskID:3",
+  "time": "2026-02-11 16:13:07"
+}
+{
+  "file": "/var/www/html/Golang/services/task_service.go:50",
+  "func": "task-management-service/services.CreateTaskService.func1",
+  "level": "info",
+  "msg": "Background task finished for taskID:3",
+  "time": "2026-02-11 16:13:09"
+}
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:17:26"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (8 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:17:47"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (8 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:18:15"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (8 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:19:56"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:21:02"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:21:02"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:21:28"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:21:36"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:21:54"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:22:03"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:22:11"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:27:01"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:27:04"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:27:07"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:27:53"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:28:54"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:29:26"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:30:01"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:33:31"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:14"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/services/task_service.go:48",
+  "func": "task-management-service/services.CreateTaskService.func1",
+  "level": "info",
+  "msg": "Background task started for taskID:4",
+  "time": "2026-02-11 16:34:35"
+}
+{
+  "file": "/var/www/html/Golang/services/task_service.go:50",
+  "func": "task-management-service/services.CreateTaskService.func1",
+  "level": "info",
+  "msg": "Background task finished for taskID:4",
+  "time": "2026-02-11 16:34:37"
+}
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:47"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:47"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:48"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:48"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:49"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:49"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:49"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:53"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:54"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:57"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:57"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:57"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:57"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:57"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:58"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:58"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:58"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:58"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:58"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:59"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:34:59"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071
+{
+  "file": "/var/www/html/Golang/utils/logger_utils.go:40",
+  "func": "task-management-service/utils.InitializeLogger",
+  "level": "debug",
+  "msg": "logFileName: 2026-02-11.log",
+  "time": "2026-02-11 16:35:52"
+}
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health-check             --> task-management-service/controllers.HealthCheck (6 handlers)
+[GIN-debug] POST   /user/login               --> task-management-service/controllers.UserLogin (6 handlers)
+[GIN-debug] GET    /task/list                --> task-management-service/controllers.TaskList (8 handlers)
+[GIN-debug] POST   /task/create              --> task-management-service/controllers.CreateTask (9 handlers)
+[GIN-debug] POST   /user/create              --> task-management-service/controllers.UserRegister (8 handlers)
+[GIN-debug] GET    /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] HEAD   /assets/*filepath         --> github.com/gin-gonic/gin.(*RouterGroup).createStaticHandler.func1 (6 handlers)
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :7071

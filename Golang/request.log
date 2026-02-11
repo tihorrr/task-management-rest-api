@@ -1,0 +1,68 @@
+time="2026-02-11T12:43:07+05:30" level=info msg="RequestLog::" duration="278.057µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/health-check
+time="2026-02-11T12:43:37+05:30" level=info msg="RequestLog::" duration="221.988µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/health-check
+time="2026-02-11T12:44:07+05:30" level=info msg="RequestLog::" duration="179.017µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/health-check
+time="2026-02-11T15:01:31+05:30" level=info msg="RequestLog::" duration="184.426µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/health-check
+time="2026-02-11T15:06:04+05:30" level=info msg="RequestLog::" duration="254.915µs" errors= formData="map[address: email: mobile: name: password:]" ip="::1" method=POST queryParams="map[]" status=401 url=/user/create
+time="2026-02-11T15:06:33+05:30" level=info msg="RequestLog::" duration=54.034374ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/create
+time="2026-02-11T15:07:59+05:30" level=info msg="RequestLog::" duration=50.044236ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=422 url=/user/login
+time="2026-02-11T15:08:01+05:30" level=info msg="RequestLog::" duration=52.901634ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:08:07+05:30" level=info msg="RequestLog::" duration=51.74019ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=422 url=/user/login
+time="2026-02-11T15:08:08+05:30" level=info msg="RequestLog::" duration=53.379435ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:08:36+05:30" level=info msg="RequestLog::" duration=55.979384ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:08:50+05:30" level=info msg="RequestLog::" duration=54.039269ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:09:19+05:30" level=info msg="RequestLog::" duration=51.542932ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:09:20+05:30" level=info msg="RequestLog::" duration=52.937472ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:15:23+05:30" level=info msg="RequestLog::" duration=52.967027ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:15:26+05:30" level=info msg="RequestLog::" duration=49.991456ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:15:29+05:30" level=info msg="RequestLog::" duration=53.647596ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/create
+time="2026-02-11T15:15:47+05:30" level=info msg="RequestLog::" duration=49.844559ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=422 url=/user/login
+time="2026-02-11T15:19:17+05:30" level=info msg="RequestLog::" duration="271.768µs" errors= formData="map[address:Test email:rohit@gmail.com mobile:7263078819 name:Rohit password:Rohit@123]" ip="::1" method=POST queryParams="map[]" status=401 url=/user/create
+time="2026-02-11T15:19:21+05:30" level=info msg="RequestLog::" duration=52.237068ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=422 url=/user/login
+time="2026-02-11T15:19:24+05:30" level=info msg="RequestLog::" duration=51.98413ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T15:19:37+05:30" level=info msg="RequestLog::" duration="769.919µs" errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=400 url=/user/create
+time="2026-02-11T15:19:52+05:30" level=info msg="RequestLog::" duration=62.875977ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/create
+time="2026-02-11T15:36:14+05:30" level=info msg="RequestLog::" duration=1.669345ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=500 url=/task/create-task
+time="2026-02-11T15:36:58+05:30" level=info msg="RequestLog::" duration=1.531974ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=500 url=/task/create-task
+time="2026-02-11T15:37:08+05:30" level=info msg="RequestLog::" duration=1.07043ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=500 url=/task/create-task
+time="2026-02-11T15:37:42+05:30" level=info msg="RequestLog::" duration=1.182913ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=500 url=/task/create-task
+time="2026-02-11T15:37:50+05:30" level=info msg="RequestLog::" duration=4.659832ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/task/create-task
+time="2026-02-11T16:04:32+05:30" level=info msg="RequestLog::" duration="731.669µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=500 url=/task/list
+time="2026-02-11T16:04:51+05:30" level=info msg="RequestLog::" duration="674.793µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=500 url=/task/list
+time="2026-02-11T16:05:50+05:30" level=info msg="RequestLog::" duration="596.192µs" errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=500 url=/task/list
+time="2026-02-11T16:06:16+05:30" level=info msg="RequestLog::" duration=3.028423ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=400 url=/task/list
+time="2026-02-11T16:06:51+05:30" level=info msg="RequestLog::" duration=3.603866ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:07:05+05:30" level=info msg="RequestLog::" duration="988.367µs" errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=400 url=/task/create
+time="2026-02-11T16:07:08+05:30" level=info msg="RequestLog::" duration=4.751438ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/task/create
+time="2026-02-11T16:07:10+05:30" level=info msg="RequestLog::" duration=1.348743ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:07:25+05:30" level=info msg="RequestLog::" duration=1.807069ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:07:42+05:30" level=info msg="RequestLog::" duration=1.082423ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:07:49+05:30" level=info msg="RequestLog::" duration=1.122589ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:07:52+05:30" level=info msg="RequestLog::" duration=1.114487ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:08:00+05:30" level=info msg="RequestLog::" duration=1.019142ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=500 url=/task/list
+time="2026-02-11T16:08:03+05:30" level=info msg="RequestLog::" duration=1.283221ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:08:05+05:30" level=info msg="RequestLog::" duration=1.145072ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:12:38+05:30" level=info msg="RequestLog::" duration="315.965µs" errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=500 url=/task/create
+time="2026-02-11T16:12:54+05:30" level=info msg="RequestLog::" duration="281.076µs" errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=500 url=/task/create
+time="2026-02-11T16:13:07+05:30" level=info msg="RequestLog::" duration=5.456386ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/task/create
+time="2026-02-11T16:13:12+05:30" level=info msg="RequestLog::" duration=1.560873ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
+time="2026-02-11T16:22:40+05:30" level=info msg="RequestLog::" duration=3.501384ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=400 url=/user/create
+time="2026-02-11T16:22:57+05:30" level=info msg="RequestLog::" duration=1.08316ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=400 url=/user/create
+time="2026-02-11T16:23:00+05:30" level=info msg="RequestLog::" duration=58.543116ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/create
+time="2026-02-11T16:23:11+05:30" level=info msg="RequestLog::" duration=55.612736ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T16:23:23+05:30" level=info msg="RequestLog::" duration="209.443µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:23:39+05:30" level=info msg="RequestLog::" duration="168.717µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:23:51+05:30" level=info msg="RequestLog::" duration="761.729µs" errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=422 url=/user/login
+time="2026-02-11T16:23:57+05:30" level=info msg="RequestLog::" duration=53.690764ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T16:24:07+05:30" level=info msg="RequestLog::" duration="335.088µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:24:09+05:30" level=info msg="RequestLog::" duration="215.824µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:24:10+05:30" level=info msg="RequestLog::" duration="169.673µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:24:43+05:30" level=info msg="RequestLog::" duration="211.351µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:25:14+05:30" level=info msg="RequestLog::" duration="182.459µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:27:09+05:30" level=info msg="RequestLog::" duration="261.611µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:29:37+05:30" level=info msg="RequestLog::" duration="297.944µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:30:00+05:30" level=info msg="RequestLog::" duration=1.848339177s errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:30:07+05:30" level=info msg="RequestLog::" duration="366.011µs" errors= formData="map[description:TESTttttttttttttttttttttt status:pending title:TEST2]" ip="::1" method=POST queryParams="map[]" status=403 url=/task/create
+time="2026-02-11T16:34:19+05:30" level=info msg="RequestLog::" duration=51.107196ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/user/login
+time="2026-02-11T16:34:29+05:30" level=info msg="RequestLog::" duration=1.031512ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=400 url=/task/create
+time="2026-02-11T16:34:35+05:30" level=info msg="RequestLog::" duration=4.986533ms errors= formData="map[]" ip="::1" method=POST queryParams="map[]" status=200 url=/task/create
+time="2026-02-11T16:34:42+05:30" level=info msg="RequestLog::" duration=1.339154ms errors= formData="map[]" ip="::1" method=GET queryParams="map[]" status=200 url=/task/list
