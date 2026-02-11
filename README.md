@@ -1,2 +1,2 @@
 # task-management-rest-api
-A RESTful Task Management API built with Golang and Gin, featuring authentication, middleware, MySQL integration, structured logging, and Docker support.
+A production-style Task Management REST API developed in Golang using the Gin framework. The project follows a layered architecture and includes authentication, middleware, logging, rate limiting, MySQL database integration, and Docker support.
